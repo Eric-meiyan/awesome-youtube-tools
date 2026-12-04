@@ -61,6 +61,7 @@ Tools that use AI to summarize YouTube video content.
 | [TubeBuddy](https://www.tubebuddy.com) | YouTube channel management and SEO toolkit. | Freemium |
 | [vidIQ](https://vidiq.com) | YouTube audience development and analytics. | Freemium |
 | [Social Blade](https://socialblade.com) | YouTube channel statistics and analytics. | ✅ Free |
+| [YouTube Title Checker](https://shoaibazeez.com/tools/youtube-title-checker/) | Check YouTube title length, character count and truncation before publishing. No sign-up required. | ✅ Free |
 
 ## Content Creation
 
