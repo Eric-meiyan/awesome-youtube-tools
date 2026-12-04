@@ -69,6 +69,7 @@ Tools that use AI to summarize YouTube video content.
 | [Opus Clip](https://www.opus.pro) | AI-powered tool to repurpose long YouTube videos into viral shorts. | Freemium |
 | [Submagic](https://www.submagic.co) | Auto-generate captions and subtitles for short-form content. | Freemium |
 | [Kapwing](https://www.kapwing.com) | Online video editor with subtitle and transcript tools. | Freemium |
+| [YouTube Description Generator](https://shoaibazeez.com/tools/youtube-description-generator/) | Create structured YouTube video descriptions with links, timestamps and hashtags. No sign-up required. | ✅ Free |
 
 ## Browser Extensions
 
