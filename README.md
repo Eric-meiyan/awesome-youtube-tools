@@ -67,7 +67,7 @@ Tools that use AI to summarize YouTube video content.
 | Tool | Description | Free? |
 |------|-------------|-------|
 | [Opus Clip](https://www.opus.pro) | AI-powered tool to repurpose long YouTube videos into viral shorts. | Freemium |
-| [ScriptCut](https://scriptcut.io/) | Organize interview answers into a paper edit and turn selected moments into captioned Shorts on paid plans. | Freemium |
+| [ScriptCut](https://scriptcut.io/?utm_source=gh-eric-meiyan-youtube-tools&utm_medium=referral&utm_campaign=directories&utm_content=gh-eric-meiyan-youtube-tools) | Organize interview answers into a paper edit and turn selected moments into captioned Shorts on paid plans. | Freemium |
 | [Submagic](https://www.submagic.co) | Auto-generate captions and subtitles for short-form content. | Freemium |
 | [Kapwing](https://www.kapwing.com) | Online video editor with subtitle and transcript tools. | Freemium |
 
