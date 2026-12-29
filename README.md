@@ -77,6 +77,7 @@ Tools that use AI to summarize YouTube video content.
 | [Tactiq](https://chrome.google.com/webstore/detail/tactiq) | Chrome | Live captions and transcripts for YouTube and meetings. |
 | [Glasp](https://glasp.co) | Chrome | YouTube transcript highlighter and note-taking. |
 | [Eightify](https://eightify.app) | Chrome | Instant AI summaries of YouTube videos. |
+| [Voltura Reel Player](https://reels.voltura.se/) | Chrome | Slow down YouTube videos and Shorts, loop a section or zoom in during playback. |
 
 ## APIs & Libraries
 
